@@ -94,14 +94,13 @@ const SomeOtherComponentThatSetsName = () => {
   return <button onClick={() => setName('Jon Doe')}>Set Name</button>;
 }
 ```
-사실 여기까지만 알아도 충분하다.
-
 
 ![image](https://user-images.githubusercontent.com/19462774/162724335-647b16ec-9f63-4876-ae92-8527c7d7b1da.png)
 ![image](https://user-images.githubusercontent.com/19462774/162724355-63fb2417-4fe2-4d6a-85e0-ba3b5ad072da.png)
 
 위와같이 데이터를 전역 상태로 저장한 것을 확인할 수 있다.
 
+사실 여기까지만 알아도 충분하다.
 하지만 전역상태를 조금더 다이나믹하게 요리하기 위해 아래와 같은 방법을 사용할 수 있다.
 
 # 2. Recoil 응용

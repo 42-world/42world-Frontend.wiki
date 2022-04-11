@@ -28,6 +28,7 @@ export const nameState = atom({
 ![image](https://user-images.githubusercontent.com/19462774/162722604-143a40f7-733c-4c59-b598-69e98a89b7dd.png)
 
 대충 위와같이 폴더를 새로 파서 파일 하나에 선언만 해놓자
+이때 default값은 무슨 일이 있어도 일단 선언해주자
 
 ## 전역처리 : RecoilRoot
 ```js

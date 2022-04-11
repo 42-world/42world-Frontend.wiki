@@ -30,7 +30,8 @@ export const nameState = atom({
 ![image](https://user-images.githubusercontent.com/19462774/162722604-143a40f7-733c-4c59-b598-69e98a89b7dd.png)
 
 대충 위와같이 폴더를 새로 파서 파일 하나에 선언만 해놓자
-이때 default값은 무슨 일이 있어도 일단 선언해주자. 그 형태는 자신이 생각하는 자료형으로 하면 되지만 추후에 얼마든지 변경될 수 있다.
+key는 다른 recoil atom과 구분될 수 있는 ID이기때문에 필수이다.
+default값은 무슨 일이 있어도 일단 선언해주자. 그 형태는 자신이 생각하는 자료형으로 하면 되지만 추후에 얼마든지 변경될 수 있다.
 Recoil은 기존 데이터 형태를 바꾸는 것에 대해 방지를 안해준다. 그렇기 때문에 사용을 매우 신중하게 해야만 한다.
 
 ## 전역처리 : RecoilRoot

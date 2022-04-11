@@ -19,13 +19,34 @@ yarn add recoil
 
 ```js
 export const nameState = atom({
-  key: 'nameState',
-  default: 'Jane Doe'
+  key: 'nameState', // unique ID
+  default: 'Jane Doe' // default value
 });
 ```
 ![image](https://user-images.githubusercontent.com/19462774/162699821-78902375-39e4-49be-8ba3-7fc47defc120.png)
 
 대충 위와같이 폴더를 새로 파서 파일 하나에 선언만 해놓자
+
+## 전역처리 : RecoilRoot
+```js
+// app.js
+import React from 'react';
+import {
+  RecoilRoot,
+  atom,
+  selector,
+  useRecoilState,
+  useRecoilValue,
+} from 'recoil';  
+
+function App() {
+  return (
+    <RecoilRoot>    // 이렇게 감싸주어야한다.
+      <CharacterCounter />
+    </RecoilRoot>
+  );
+}
+```
 
 ## 정의 함수 : useRecoilState, useRecoilValue, useSetRecoilState
 - useRecoilState — value와 setter 모두 가져온다. atom의 값을 구독하여 업데이트할 수 있는 hook. useState와 동일한 방식으로 사용할 수 있다.
@@ -121,3 +142,4 @@ export const imageState = atomFamily({
 atom과 atomFamily의 차이점은 atomFamily는 내부적으로 memoization을 할 것이기 때문에, 각 인스턴스마다 고유한 키를 만들 필요가 없다. 즉 코드의 memoize와 같이 key: `item-${id}` 부분이 없어도 된다.
 
 참고자료 : https://ui.toast.com/weekly-pick/ko_20200616
+https://recoiljs.org/docs/introduction/getting-started/

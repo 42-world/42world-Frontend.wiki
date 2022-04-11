@@ -18,6 +18,7 @@ yarn add recoil
 그냥 React State이다.
 
 ```js
+// src/store/name.js
 import {atom} from 'recoil'
 
 export const nameState = atom({
@@ -25,10 +26,12 @@ export const nameState = atom({
   default: 'Jane Doe' // default value
 });
 ```
+
 ![image](https://user-images.githubusercontent.com/19462774/162722604-143a40f7-733c-4c59-b598-69e98a89b7dd.png)
 
 대충 위와같이 폴더를 새로 파서 파일 하나에 선언만 해놓자
-이때 default값은 무슨 일이 있어도 일단 선언해주자
+이때 default값은 무슨 일이 있어도 일단 선언해주자. 그 형태는 자신이 생각하는 자료형으로 하면 되지만 추후에 얼마든지 변경될 수 있다.
+Recoil은 기존 데이터 형태를 바꾸는 것에 대해 방지를 안해준다. 그렇기 때문에 사용을 매우 신중하게 해야만 한다.
 
 ## 전역처리 : RecoilRoot
 ```js
@@ -50,6 +53,8 @@ function App() {
   );
 }
 ```
+
+위와같이 최상단에 RecoilRoot를 작성해주면 언제 어디에서든 Recoil을 호출할 수 있다.
 
 ## 정의 함수 : useRecoilState, useRecoilValue, useSetRecoilState
 - useRecoilState — value와 setter 모두 가져온다. atom의 값을 구독하여 업데이트할 수 있는 hook. useState와 동일한 방식으로 사용할 수 있다.

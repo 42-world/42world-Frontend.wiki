@@ -16,7 +16,8 @@ yarn add recoil
 
 # 1. Recoil 기본
 ## 선언 함수 : Atom
-그냥 React State이다.
+먼저 Recoil을 사용한다는 점, 그리고 다른 Recoil가 구분되는 자료라는 것을 알려줄 필요가 있다.
+그래서 아래와 같이 유일한 키값을 가진 atom 변수를 하나 외부 파일에 선언해준다.
 
 ```js
 // src/store/name.js

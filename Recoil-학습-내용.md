@@ -18,12 +18,14 @@ yarn add recoil
 그냥 React State이다.
 
 ```js
+import {atom} from 'recoil'
+
 export const nameState = atom({
   key: 'nameState', // unique ID
   default: 'Jane Doe' // default value
 });
 ```
-![image](https://user-images.githubusercontent.com/19462774/162699821-78902375-39e4-49be-8ba3-7fc47defc120.png)
+![image](https://user-images.githubusercontent.com/19462774/162722604-143a40f7-733c-4c59-b598-69e98a89b7dd.png)
 
 대충 위와같이 폴더를 새로 파서 파일 하나에 선언만 해놓자
 

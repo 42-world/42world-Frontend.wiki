@@ -33,7 +33,8 @@ export const nameState = atom({
 
 대충 위와같이 폴더를 새로 파서 파일 하나에 선언만 해놓자
 key는 다른 recoil atom과 구분될 수 있는 ID이기때문에 필수이다.
-default값은 무슨 일이 있어도 일단 선언해주자. 그 형태는 자신이 생각하는 자료형으로 하면 되지만 추후에 얼마든지 변경될 수 있다.
+default값은 무슨 일이 있어도 일단 선언해주자. 안그러면 에러문구가 나온다.
+default의 자료형은 자신이 원하는 자료형으로 하면 되지만 추후에 얼마든지 변경될 수 있다.
 Recoil은 기존 데이터 형태를 바꾸는 것에 대해 방지를 안해준다. 그렇기 때문에 사용을 매우 신중하게 해야만 한다.
 
 ## 전역처리 : RecoilRoot
@@ -94,12 +95,14 @@ const SomeOtherComponentThatSetsName = () => {
 }
 ```
 사실 여기까지만 알아도 충분하다.
-하지만 전역상태를 조금더 다이나믹하게 요리하기 위해 아래와 같은 방법을 사용할 수 있다.
+
 
 ![image](https://user-images.githubusercontent.com/19462774/162724335-647b16ec-9f63-4876-ae92-8527c7d7b1da.png)
 ![image](https://user-images.githubusercontent.com/19462774/162724355-63fb2417-4fe2-4d6a-85e0-ba3b5ad072da.png)
 
 위와같이 데이터를 전역 상태로 저장한 것을 확인할 수 있다.
+
+하지만 전역상태를 조금더 다이나믹하게 요리하기 위해 아래와 같은 방법을 사용할 수 있다.
 
 # 2. Recoil 응용
 ## 두 atom간의 연산 : selector

@@ -7,6 +7,12 @@ Recoil : 러닝커브가 낮다.
 컴포넌트가 사용하는 데이터 조각만 사용할 수 있고, 계산된 selector를 선언할 수 있으며, 비동기 데이터 흐름을 위한 내장 솔루션까지 제공.
 동적 키로 atom을 만들고, selector에 인자를 보내는 등 모두 간단하게 할 수 있다.
 
+# 0. Recoil 설치
+```
+npm install recoil
+yarn add recoil
+```
+
 # 1. Recoil 기본
 ## 선언 함수 : Atom
 그냥 React State이다.

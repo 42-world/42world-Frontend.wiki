@@ -6,6 +6,7 @@ Recoil : 러닝커브가 낮다.
 어플리케이션을 RecoilRoot로 감싸고, 데이터를 atom이라는 단위로 선언하여 useState를 useRecoilState로 대체하기.
 컴포넌트가 사용하는 데이터 조각만 사용할 수 있고, 계산된 selector를 선언할 수 있으며, 비동기 데이터 흐름을 위한 내장 솔루션까지 제공.
 동적 키로 atom을 만들고, selector에 인자를 보내는 등 모두 간단하게 할 수 있다.
+단점으로는 자료형이 쉽게 바뀔 수 있기에 주의해서 사용이 요해진다.
 
 # 0. Recoil 설치
 ```
@@ -65,6 +66,7 @@ function App() {
 ```js
 import {nameState} from './someplace'
 // useRecoilState
+// 아래와 같이 파일 어딘가에서 useRecoilState로 nameState를 정의해주면 이후부터 언제어디에서든 사용이 가능해진다.
 const NameInput = () => {
   const [name, setName] = useRecoilState(nameState);
   const onChange = (event) => {
@@ -75,12 +77,16 @@ const NameInput = () => {
    <div>Name: {name}</div>
   </>;
 }
+
 // useRecoilValue
+// value만 가져오는 함수
 const SomeOtherComponentWithName = () => {
   const name = useRecoilValue(nameState);
   return <div>{name}</div>;
 }
+
 // useSetRecoilState  
+// setter 함수만 가져오는 함수
 const SomeOtherComponentThatSetsName = () => {
   const setName = useSetRecoilState(nameState);
   return <button onClick={() => setName('Jon Doe')}>Set Name</button>;

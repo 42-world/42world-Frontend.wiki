@@ -14,3 +14,10 @@ git checkout -t origin/develop # remote
 git branch -d <branch_name>
 git branch -D <branch_name> # force remove -> 이걸 정말 많이 사용할 거다.
 ```
+
+# git rebase
+```
+git checkout issue3
+git rebase main
+git rebase --continue
+```

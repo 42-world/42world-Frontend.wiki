@@ -7,13 +7,31 @@ dayjs는 날짜데이터를 파싱하는 패키지이다.
 # 설치
 `npm install -y dayjs`
 
-# 사용하기
-![image](https://user-images.githubusercontent.com/19462774/163663809-e2024780-ff29-42e4-ad7a-d5b4779f37f5.png)
+# 데이터 변환하기
 
-```js
-import dayjs from 'dayjs';
-  const getCommentTime = time =>
-    dayjs(time).isSame(dayjs(), 'day')
-      ? dayjs(time).format('HH:mm')
-      : dayjs(time).format('MM/DD');
-```
+![image](https://user-images.githubusercontent.com/19462774/163664056-4d196bfa-543a-4470-ac90-f13896dc512b.png)
+![image](https://user-images.githubusercontent.com/19462774/163664031-3134236f-49ad-4a6b-9818-0d6d2b7f5ad8.png)
+
+먼저 dayjs로 createdAt 데이터를 긁어보면 위와같이데이터가 출력된다.
+
+![image](https://user-images.githubusercontent.com/19462774/163664223-f2e5a9bd-47c5-421b-a931-79c6771cfcbf.png)
+
+이 상황에서 오늘 이 글이 작성된것인지를 확인하기 위해 isSame을 사용했다.
+
+![image](https://user-images.githubusercontent.com/19462774/163664239-0d33427f-e525-4d21-a241-700057de6466.png)
+
+만약 dayjs()를 그냥 사용하면 현재 날짜/시간이 출력되는데 이걸 이용해서 dayjs의 isSame 함수에 dayjs()와 dayjs()가 가지고 있는 day 부분이 같은지를 비교한것이다.
+
+만약같다면 시간이 출력되고 다르다면 날짜를 출력해주면된다.
+
+![image](https://user-images.githubusercontent.com/19462774/163664302-4e663ee8-0ccf-4a6c-8048-48071178db82.png)
+
+보다 자세한 설명은 위의 블로그 내용을 확인할 것
+
+# 완성
+![image](https://user-images.githubusercontent.com/19462774/163664287-a2c510c5-a568-4127-b30e-cdec3b14e792.png)
+
+출력형식은 dayjs(time).format()으로 지정해주면된다.
+
+# 참고
+https://jsikim1.tistory.com/196

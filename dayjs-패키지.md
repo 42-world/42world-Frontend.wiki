@@ -10,9 +10,11 @@ dayjs는 날짜데이터를 파싱하는 패키지이다.
 # 데이터 변환하기
 
 ![image](https://user-images.githubusercontent.com/19462774/163664056-4d196bfa-543a-4470-ac90-f13896dc512b.png)
+
 ![image](https://user-images.githubusercontent.com/19462774/163664031-3134236f-49ad-4a6b-9818-0d6d2b7f5ad8.png)
 
 먼저 dayjs로 createdAt 데이터를 긁어보면 위와같이데이터가 출력된다.
+확인해보면 우리가 받았던 이상한 데이터가 모두 파싱되어 출력된것을 확인할 수 있다.
 
 ![image](https://user-images.githubusercontent.com/19462774/163664223-f2e5a9bd-47c5-421b-a931-79c6771cfcbf.png)
 
@@ -20,7 +22,11 @@ dayjs는 날짜데이터를 파싱하는 패키지이다.
 
 ![image](https://user-images.githubusercontent.com/19462774/163664239-0d33427f-e525-4d21-a241-700057de6466.png)
 
-만약 dayjs()를 그냥 사용하면 현재 날짜/시간이 출력되는데 이걸 이용해서 dayjs의 isSame 함수에 dayjs()와 dayjs()가 가지고 있는 day 부분이 같은지를 비교한것이다.
+만약 dayjs()를 그냥 사용하면 현재 날짜/시간이 출력되는데 이걸 이용해서 createdAt이 오늘인지를 확인한다.
+1. dayjs(time)에 isSame 함수를 사용한다.
+2. 매개변수로 dayjs()와 "day"를 입력한다.
+3. dayjs(time)의 day부분과 dayjs()의 오늘 데이터중 day 부분을 비교한다.
+4. 둘이 같은 날짜이면 true 아니면 false를 반환한다.
 
 만약같다면 시간이 출력되고 다르다면 날짜를 출력해주면된다.
 

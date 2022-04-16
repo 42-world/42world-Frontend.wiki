@@ -21,3 +21,10 @@ git checkout issue3
 git rebase main
 git rebase --continue
 ```
+
+# git 취소
+https://gmlwjd9405.github.io/2018/05/25/git-add-cancle.html
+
+## git commit message 수정
+`git commit --amend`
+

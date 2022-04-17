@@ -100,7 +100,6 @@ const SomeOtherComponentThatSetsName = () => {
 }
 ```
 
-<br>
 ![image](https://user-images.githubusercontent.com/19462774/162724335-647b16ec-9f63-4876-ae92-8527c7d7b1da.png)
 
 ![image](https://user-images.githubusercontent.com/19462774/162724355-63fb2417-4fe2-4d6a-85e0-ba3b5ad072da.png)

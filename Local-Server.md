@@ -1,12 +1,11 @@
 # 환경 설치
 0. https://docs.docker.com/desktop/mac/install/
-
 <br>
 위의 사이트에 가서 docker 을 설치하면 자동으로 docker와 docker-compose 가 설치된다.
 
 # 로컬 서버 띄우기
 1. 백엔드 깃헙페이지로 간다
-2. 주소를 복사해서 다음의 명령어를 원하는 위치에서 실행시킨다.
+2. 주소를 복사해서 다음의 명령어를 원하는 위치에서 실행시킨다.<br>
 `git clone https://github.com/42-world/42world-Backend.git`
 3. `cd 42world-Backend.git`
 4. `npm install -g yarn`

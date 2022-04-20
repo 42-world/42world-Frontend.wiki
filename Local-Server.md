@@ -15,7 +15,9 @@
 <img width="963" alt="image" src="https://user-images.githubusercontent.com/19462774/164256420-c26993a6-1c06-47bf-a7c0-94c330d511d7.png">
 <img width="821" alt="image" src="https://user-images.githubusercontent.com/19462774/164256512-1209efec-4b94-4e31-bf18-85c266eba6d2.png">
 
-.env.dev 부분 전체를 복사한다.
+<br>
+.env.dev 부분 전체를 복사한다. (보안상 노출될 위험이 있으니 위키에 캡처는 뜨지 않는다.
+<br>
 
 8. 이전에 git clone 했던 폴더의 config 폴더로 이동한다.
 9. sample.env.dev의 명칭을 .env.dev로 바꾸고 파일안에 노션에서 복사해온 내용을 복붙한다.

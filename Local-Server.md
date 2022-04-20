@@ -31,3 +31,15 @@
 위와같이 localhost:8888로 통신하도록 한다.
 
 13. frontend의 react 프로그램을 실행시키고 정상 통신될때까지 기다린다.
+
+
+***
+
+추가..
+
+우리가 로컬에서 서버를 실행하고 접속하면 user의 role이 NOVICE이다.
+그래서 요청을 보내면 406 Not Accepted만 받게 된다.
+
+로컬 DB에서 우리의 role을 수정해야 하는 것을 잊지 말자!
+
+(나(hyeonkim)는 sql 문외한이라 TablePlus라는 무료 DB GUI툴을 사용해서 권한을 수정했다.)

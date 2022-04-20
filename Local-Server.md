@@ -1,5 +1,5 @@
 # 환경 설치
-https://docs.docker.com/desktop/mac/install/
+0. https://docs.docker.com/desktop/mac/install/
 위의 사이트에 가서 docker 을 설치하면 자동으로 docker와 docker-compose 가 설치된다.
 
 # 로컬 서버 띄우기

@@ -7,7 +7,7 @@
 1. 백엔드 깃헙페이지로 간다
 2. 주소를 복사해서 다음의 명령어를 원하는 위치에서 실행시킨다.<br>
 `git clone https://github.com/42-world/42world-Backend.git`
-3. `cd 42world-Backend.git`
+3. `cd 42world-Backend`
 4. `npm install -g yarn`
 5. `yarn install`
 6. 42 world 노션 페이지 가장 아래쪽으로 내려간다

@@ -16,12 +16,14 @@
 <img width="821" alt="image" src="https://user-images.githubusercontent.com/19462774/164256512-1209efec-4b94-4e31-bf18-85c266eba6d2.png">
 
 <br>
-.env.dev 부분 전체를 복사한다. (보안상 노출될 위험이 있으니 위키에 캡처는 뜨지 않는다.
+<br>
+.env.dev 부분 전체를 복사한다. (보안상 노출될 위험이 있으니 위키에 캡처는 뜨지 않는다.)
+<br>
 <br>
 
 8. 이전에 git clone 했던 폴더의 config 폴더로 이동한다.
 9. sample.env.dev의 명칭을 .env.dev로 바꾸고 파일안에 노션에서 복사해온 내용을 복붙한다.
-10. console 을 열어서 `Makefile`이 있는 위치로 이동한다.
+10. console(터미널) 을 열어서 `Makefile`이 있는 위치로 이동한다.
 11. `make dev` 해서 서버를 실행시킨다.
 12. 이제 client 의 network/APIType.js 의 통신위치를 수정한다
 <img width="990" alt="image" src="https://user-images.githubusercontent.com/19462774/164257029-0b9b0ab2-2847-4ece-bc9c-1b4b47e91e34.png">
